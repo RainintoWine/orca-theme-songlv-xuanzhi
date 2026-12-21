@@ -1,7 +1,6 @@
 # 宋律 · 宣纸（浅色）for ORCA
 
-把 DSH 主题 [RainintoWine/dsh-theme-xuanzhi](https://github.com/RainintoWine/dsh-theme-xuanzhi)
-的**浅色配方**移植为 ORCA 原生主题插件：只使用 ORCA 的公开主题 token、`tokenColors` 与
+只使用 ORCA 的公开主题 token、`tokenColors` 与
 原生 Appearance 设置，不注入 CSS、不改 ORCA 安装文件、不改终端主题。
 
 ## 已移植
