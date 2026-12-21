@@ -1,0 +1,22 @@
+{
+  "manifestVersion": 2,
+  "id": "songlv-xuanzhi",
+  "name": "Songlv Xuanzhi (宣纸浅色)",
+  "version": "1.0.0",
+  "description": "宋律 · 宣纸（浅色）的 ORCA 原生主题移植：宣纸暖白、汝窑天青与赭石语义色，不注入 CSS。",
+  "license": "MIT",
+  "repository": "https://github.com/RainintoWine/orca-theme-songlv-xuanzhi",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "execution": "data",
+  "contributes": {
+    "themes": [
+      {
+        "id": "songlv-xuanzhi-light",
+        "title": "宋律 · 宣纸（浅色）",
+        "path": "themes/songlv-xuanzhi-light.json"
+      }
+    ]
+  }
+}
